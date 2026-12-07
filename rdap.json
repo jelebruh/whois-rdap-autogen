@@ -2411,6 +2411,9 @@
     "george": [
         "https://rdap.nic.george/"
     ],
+    "gf": [
+        "https://rdap.nic.gf/"
+    ],
     "gmx": [
         "https://rdap.nic.gmx/"
     ],
@@ -2590,6 +2593,9 @@
     ],
     "moto": [
         "https://rdap.nic.moto/"
+    ],
+    "mq": [
+        "https://rdap.nic.mq/"
     ],
     "ms": [
         "https://rdap.nic.ms/"
